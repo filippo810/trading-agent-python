@@ -1,0 +1,18 @@
+# Python venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env
+
+# Excel outputs
+*.xlsx
+*.xls
+segnali_*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
